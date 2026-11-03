@@ -5,4 +5,4 @@ Kho project nhóm môn Công nghệ phần mềm
 * **Hoàng Kinh Thư** - MSV: 2023A0928 - *Trưởng nhóm* (https://github.com/thuhkk64cntt-a-cell)
 * **Lò Trung Thực** - MSV: 2023A1183 - *Thành viên* (https://github.com/lotrungthuc3-code)
 * **Tòng Văn Học** - MSV: 2023A0878 - *Thành viên* (https://github.com/hoctvk64cntt-a )
-* **Ong Xay** - MSV:                - *Thành viên* (https://github.com/ongxay327-afk)
+* **Ong Xay**  - MSV: 2023AN062     - *Thành viên* (https://github.com/ongxay327-afk)
