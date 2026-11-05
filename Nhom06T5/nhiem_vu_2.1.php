@@ -1,3 +1,11 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+</head>
+<body>
+
 <?php
 $trangThai = 9;
 
@@ -8,3 +16,7 @@ if ($trangThai == 1) {
 } else {
     echo "Không xác định";
 }
+?>
+
+</body>
+</html>
