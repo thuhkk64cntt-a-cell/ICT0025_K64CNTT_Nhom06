@@ -1,6 +1,9 @@
 <?php
 // 1. Khai báo biến ban đầu
 $ho_ten = "";
+$ma_sv = "";
+$lop = "";
+$so_dien_thoai = "";
 $email = "";
 $gioi_tinh = "Nam";
 $mat_khau = "";
@@ -11,6 +14,9 @@ $thanh_cong = false;
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // Lấy dữ liệu từ form
     $ho_ten = trim($_POST["ho_ten"]);
+    $ma_sv = trim($_POST["ma_sv"]);
+    $lop = trim($_POST["lop"]);
+    $so_dien_thoai = trim($_POST["so_dien_thoai"]);
     $email = trim($_POST["email"]);
     $gioi_tinh = $_POST["gioi_tinh"];
     $mat_khau = $_POST["mat_khau"];
@@ -19,6 +25,21 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // Kiểm tra họ tên
     if ($ho_ten == "") {
         $loi["ho_ten"] = "Vui lòng nhập họ tên.";
+    }
+
+    // Kiểm tra mã sinh viên
+    if ($ma_sv == "") {
+        $loi["ma_sv"] = "Vui lòng nhập mã sinh viên.";
+    }
+
+    // Kiểm tra lớp
+    if ($lop == "") {
+        $loi["lop"] = "Vui lòng nhập lớp.";
+    }
+
+    // Kiểm tra số điện thoại
+    if ($so_dien_thoai == "") {
+        $loi["so_dien_thoai"] = "Vui lòng nhập số điện thoại.";
     }
 
     // Kiểm tra email
@@ -63,8 +84,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             </p>
             <table>
                 <tr><th>Họ tên</th><td><?php echo htmlspecialchars($ho_ten); ?></td></tr>
+                <tr><th>Mã sinh viên</th><td><?php echo htmlspecialchars($ma_sv); ?></td></tr>
+                <tr><th>Lớp</th><td><?php echo htmlspecialchars($lop); ?></td></tr>
+                <tr><th>Số điện thoại</th><td><?php echo htmlspecialchars($so_dien_thoai); ?></td></tr>
                 <tr><th>Email</th><td><?php echo htmlspecialchars($email); ?></td></tr>
-                <tr><th>Giới tính</th><td><?php echo htmlspecialchars($gioi_tinh); ?></td></tr>
+                <tr><th>Họ tên</th><td><?php echo htmlspecialchars($ho_ten); ?></td></tr>
+<tr><th>Giới tính</th><td><?php echo htmlspecialchars($gioi_tinh); ?></td></tr>
                 <tr><th>Mật khẩu</th><td><?php echo strlen($mat_khau); ?> ký tự</td></tr>
             </table>
             <a class="nut" href="dang_nhap.php">Đến trang đăng nhập</a>
@@ -79,6 +104,25 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                        value="<?php echo htmlspecialchars($ho_ten); ?>">
                 <?php if (isset($loi["ho_ten"])) { ?>
                     <p class="loi"><?php echo $loi["ho_ten"]; ?></p>
+                <?php } ?>
+
+                <label for="ma_sv">Mã sinh viên</label>
+                <input type="text" id="ma_sv" name="ma_sv"
+                       value="<?php echo htmlspecialchars($ma_sv); ?>">
+                <?php if (isset($loi["ma_sv"])) { ?>
+                    <p class="loi"><?php echo $loi["ma_sv"]; ?></p>
+                <?php } ?>
+                <label for="lop">Lớp</label>
+                <input type="text" id="lop" name="lop"
+                       value="<?php echo htmlspecialchars($lop); ?>">
+                <?php if (isset($loi["lop"])) { ?>
+                    <p class="loi"><?php echo $loi["lop"]; ?></p>
+                <?php } ?>
+                <label for="so_dien_thoai">Số điện thoại</label>
+                <input type="text" id="so_dien_thoai" name="so_dien_thoai"
+                       value="<?php echo htmlspecialchars($so_dien_thoai); ?>">
+                <?php if (isset($loi["so_dien_thoai"])) { ?>    
+                    <p class="loi"><?php echo $loi["so_dien_thoai"]; ?></p>
                 <?php } ?>
 
                 <label for="email">Email</label>
@@ -104,7 +148,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <input type="password" id="mat_khau" name="mat_khau">
                 <?php if (isset($loi["mat_khau"])) { ?>
                     <p class="loi"><?php echo $loi["mat_khau"]; ?></p>
-                <?php } ?>
+<?php } ?>
 
                 <label for="nhap_lai">Nhập lại mật khẩu</label>
                 <input type="password" id="nhap_lai" name="nhap_lai">
