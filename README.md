@@ -28,8 +28,3 @@ Hệ thống gồm hai nhóm người dùng chính:
 - Xem chi tiết giải đấu.
 - Tra cứu thông tin đăng ký tham gia.
 
-- QuanLyGiaiTheThao_schema.sql: Cơ sở dữ liệu của hệ thống.
-- SoDo: Các sơ đồ UML.
-- BangMoTaCSDL: Bảng mô tả cơ sở dữ liệu.
-- PHAN_CONG.md: Phân công công việc.
-- DONG_GOP.md: Ghi nhận đóng góp của thành viên.
