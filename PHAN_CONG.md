@@ -6,9 +6,9 @@ PHÂN CÔNG CÔNG VIỆC NHÓM
 - Mục tiêu: quản lý giải đấu thể thao sinh viên, đăng ký tham gia giải, quản lý đội thi đấu, lịch thi đấu và kết quả.
 
 STT	Thành viên	Vai trò
-1	Thành viên 1 – Lò Trung Thực	Phát triển chức năng quản lý sinh viên và tài khoản
+1	Thành viên 1 – Ong Xay Po Tho	Phát triển chức năng quản lý sinh viên và tài khoản
 2	Thành viên 2 – Tòng Văn Học	Phát triển chức năng quản lý môn thể thao và giải đấu; phụ trách cơ sở dữ liệu
-3	Thành viên 3 – Ong Xay Po Tho	Phát triển chức năng đăng ký giải và quản lý đội tham gia
+3	Thành viên 3 – Lò Trung Thực	Phát triển chức năng đăng ký giải và quản lý đội tham gia
 4	Thành viên 4 – Hoàng Kinh Thư	Nhóm trưởng; quản lý lịch thi đấu, kết quả và tổng hợp tài liệu
 
 
